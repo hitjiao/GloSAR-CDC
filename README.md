@@ -1,2 +1,2 @@
 # GloSAR-CDC
- AGlobal-Scale Benchmark for Bi-Temporal SAR Change Detection and Captioning
+ A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Captioning
