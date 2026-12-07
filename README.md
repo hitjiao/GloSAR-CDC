@@ -2,7 +2,7 @@
 
 <h1><a href="https://github.com/hitjiao/GloSAR-CDC">GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Captioning</a></h1>
 
-**Jiao et al.**
+**Jinqi Zhang et al.**
 
 </div>
 
@@ -14,8 +14,6 @@ Official PyTorch implementation of **GloSAR-CDC**, a global-scale benchmark for 
 
 ## 🥳News
 
-- 2026-12: The dataset **GloSAR-CDC** is **available**.
-- 2026-12: The code is **available**.
 
 ## Table of Contents
 
@@ -199,25 +197,14 @@ You can also download our pretrained model and put it in `./models_GLOSAR/`, the
 
 If you find this paper useful in your research, please consider citing:
 
-```
-@article{Jiao_GloSAR_CDC,
-  title={GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Captioning},
-  author={Jiao, ...},
-  journal={},
-  year={2026}
-}
-```
 
 ## Acknowledgement
 
 Thanks to the following repository:
 
-[Change-Agent](https://github.com/Chen-Yang-Liu/Change-Agent); [RSICCformer](https://github.com/Chen-Yang-Liu/RSICC); [Chg2Cap](https://github.com/ShizhenChang/Chg2Cap); [SegFormer](https://github.com/NVlabs/SegFormer)
+[Change-Agent](https://github.com/Chen-Yang-Liu/Change-Agent)
 
 ## License
 
 This repo is distributed under [MIT License](https://github.com/hitjiao/GloSAR-CDC/blob/main/LICENSE). The code can be used for academic purposes only.
 
-## Contact Us
-
-If you have any other questions❓, please contact us in time 👬
