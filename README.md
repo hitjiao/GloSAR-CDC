@@ -12,11 +12,8 @@ Official PyTorch implementation of **GloSAR-CDC**, a global-scale benchmark for 
 
 > Unlike existing change captioning datasets built on optical imagery, GloSAR-CDC is built on **Synthetic Aperture Radar (SAR)** observations, which are unaffected by cloud cover and illumination conditions.
 
-<p align="center">
-  <a href="https://github.com/user-attachments/assets/e84e1644-9f16-4bbf-b349-c87fe6cbae35">
-    <img src="images/tongji.png" width="85%">
-  </a>
-</p>
+<img width="5000" height="2637" alt="tongji" src="https://github.com/user-attachments/assets/04440cb0-3b73-4765-9e21-2827909153ad" />
+
 
 ## 🥳News
 
@@ -36,7 +33,7 @@ Official PyTorch implementation of **GloSAR-CDC**, a global-scale benchmark for 
 
 The overview of the model:
 
-<img width="910" height="459" alt="overall" src="https://github.com/user-attachments/assets/32f9962b-4aae-4131-9c2e-0fbf77d098e8" />
+<img width="3000" height="1514" alt="overall" src="https://github.com/user-attachments/assets/ddf7b144-af1e-4ba1-8a64-e2ba6dc5ba44" />
 
 
 The model jointly solves change detection (pixel-level) and change captioning (semantic-level), and lets the two tasks interact bidirectionally through the **BSSI** (Bidirectional Semantic-Semantic Interaction) module.
