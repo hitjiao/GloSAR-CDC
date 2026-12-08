@@ -26,21 +26,11 @@ Official PyTorch implementation of **GloSAR-CDC**, a global-scale benchmark for 
 - Download the GloSAR-CDC dataset: [GloSAR-CDC.zip](https://github.com/hitjiao/GloSAR-CDC/releases/download/GloSARCDCData/GloSAR-CDC.zip) (**Available Now!**).
 - The dataset provides bi-temporal SAR image pairs together with change detection masks and descriptive sentences, covering multiple change categories (e.g. disaster, urban, ...) at a global scale.
 
-<br>
-<div align="center">
-  <img src="resource/dataset.png" width="800"/>
-</div>
-<br>
-
 ## Training of the model
 
 The overview of the model:
 
-<br>
-<div align="center">
-  <img src="resource/model.png" width="800"/>
-</div>
-<br>
+<br><img width="9105" height="4595" alt="overall" src="https://github.com/user-attachments/assets/266ee8e1-6dff-44b9-97b4-137dd332705c" />
 
 The model jointly solves change detection (pixel-level) and change captioning (semantic-level), and lets the two tasks interact bidirectionally through the **BSSI** (Bidirectional Semantic-Semantic Interaction) module.
 
@@ -130,14 +120,6 @@ Make sure you performed the data preparation above. Then, start training as foll
 python train_SAR.py --data_folder /DATA_PATH_ROOT/GloSAR --list_path ./data/GloSAR/ --savepath ./models_GLOSAR/
 ```
 
-Training runs in three phases automatically:
-
-| Phase | `train_goal` | Stage | Initialized from | Early-stop patience |
-|---|---|---|---|---|
-| 1. Joint training | `2` | `s1` | scratch (pretrained backbone) | 10 |
-| 2. Caption finetune | `1` | `s2` | best caption checkpoint of phase 1 | 5 |
-| 3. Detection finetune | `0` | `s2` | best detection checkpoint of phase 1 | 5 |
-
 Checkpoints are saved under `./models_GLOSAR/<run_name>/` in three directories:
 
 ```
@@ -153,28 +135,25 @@ Checkpoints are saved under `./models_GLOSAR/<run_name>/` in three directories:
 Evaluate one checkpoint on the test split:
 
 ```python
-python test_single_BSSI.py --data_folder /DATA_PATH_ROOT/GloSAR --list_path ./data/GloSAR/ --checkpoint {checkpoint_PATH}
+python test_single.py --data_folder /DATA_PATH_ROOT/GloSAR --list_path ./data/GloSAR/ --checkpoint {checkpoint_PATH}
 ```
 
 Evaluate all three checkpoint groups of a training run at once:
 
 ```python
-python test_batch_BSSI.py --data_folder /DATA_PATH_ROOT/GloSAR --list_path ./data/GloSAR/ --model_root {model_root_PATH}
+python test_batch.py --data_folder /DATA_PATH_ROOT/GloSAR --list_path ./data/GloSAR/ --model_root {model_root_PATH}
 ```
-
-We recommend training the model 5 times to get an average score.
 
 ### Inference
 
 Run inference on a single image pair and save the predicted change mask:
 
 ```python
-python test_single_BSSI.py --data_folder /DATA_PATH_ROOT/GloSAR --list_path ./data/GloSAR/ --checkpoint {checkpoint_PATH} --save_mask 1 --save_inputs 1
+python test_single.py --data_folder /DATA_PATH_ROOT/GloSAR --list_path ./data/GloSAR/ --checkpoint {checkpoint_PATH} --save_mask 1 --save_inputs 1
 ```
 
 You can also download our pretrained model and put it in `./models_GLOSAR/`, then pass its path to `--checkpoint`.
 
-**Outputs** of `test_single_BSSI.py` (in `--result_dir`, default `./test_single_result/`):
 
 | File | Content |
 |---|---|
