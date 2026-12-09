@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <h1><a href="https://github.com/hitjiao/GloSAR-CDC">GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Captioning</a></h1>
@@ -7,19 +8,6 @@ https://arxiv.org/abs/2612.11056
 </div>
 
 ## Share us a :star: if you're interested in this repo
-
-Official PyTorch implementation of **GloSAR-CDC**, a global-scale benchmark for bi-temporal **SAR** change detection and change captioning.
-
-> SAR change detection (CD) datasets lack semantic descriptions, while current change captioning (CC)
-benchmarks predominantly rely on optical imagery. To fill this gap, we construct GloSAR-CDC, a
-global SAR CD and CC benchmark comprising 10,898 pairs of bi-temporal Sentinel-1 images, 54,490
-English change captions, and corresponding pixel-level change masks, covering approximately 78
-countries, 329 change scenarios, and six change categories.
-
-<img width="5000" height="2637" alt="tongji" src="https://github.com/user-attachments/assets/04440cb0-3b73-4765-9e21-2827909153ad" />
-
-
-## 🥳News
 
 
 ## Table of Contents
@@ -31,14 +19,24 @@ countries, 329 change scenarios, and six change categories.
 ## GloSAR-CDC dataset
 
 - Download the GloSAR-CDC dataset: [GloSAR-CDC.zip](https://github.com/hitjiao/GloSAR-CDC/releases/download/GloSARCDCData/GloSAR-CDC.zip) (**Available Now!**).
-- The dataset provides bi-temporal SAR image pairs together with change detection masks and descriptive sentences, covering multiple change categories (e.g. disaster, urban, ...) at a global scale.
+
+> SAR change detection (CD) datasets lack semantic descriptions, while current change captioning (CC)
+benchmarks predominantly rely on optical imagery. To fill this gap, we construct GloSAR-CDC, a
+global SAR CD and CC benchmark comprising 10,898 pairs of bi-temporal Sentinel-1 images, 54,490
+English change captions, and corresponding pixel-level change masks, covering approximately 78
+countries, 329 change scenarios, and six change categories.
+
+<img width="5000" height="2637" alt="tongji" src="https://github.com/user-attachments/assets/04440cb0-3b73-4765-9e21-2827909153ad" />
+Statistics of GloSAR-CDC and comparison with existing CC datasets. (a) Distribution of the six change categories. (b) Number of scenarios in the 15 most frequent countries and regions. (c) Relation between the change area and its bounding-box area (square-root scale; color denotes density). (d) Caption word cloud. (e) Caption-length distribution; the red dashed line marks the mean (23.83 words). (f) Comparison in image pairs, captions, total words, average caption length, and vocabulary size.
+
+<img width="740" height="175" alt="example" src="https://github.com/user-attachments/assets/bd8b3e15-4338-484e-bb93-ee09ad049406" />
+Representative examples of GloSAR-CDC, including bitemporal SAR images (T1 and T2), change masks, and corresponding captions.
 
 ## Training of the model
 
 The overview of the model:
 
 <img width="3000" height="1514" alt="overall" src="https://github.com/user-attachments/assets/ddf7b144-af1e-4ba1-8a64-e2ba6dc5ba44" />
-
 
 The model jointly solves change detection (pixel-level) and change captioning (semantic-level), and lets the two tasks interact bidirectionally through the **BSSI** (Bidirectional Semantic-Semantic Interaction) module.
 
