@@ -1,13 +1,6 @@
 # GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Captioning
 
-<div align="center">
-
-<h1><a href="https://github.com/hitjiao/GloSAR-CDC">GloSAR-CDC</a></h1>
-
-**Jinqi Zhang et al.**
-
-[![arXiv](https://img.shields.io/badge/arXiv-2612.11056-b31b1b.svg)](https://arxiv.org/abs/2612.11056)
-[![Dataset](https://img.shields.io/badge/Dataset-Available-brightgreen.svg)](https://github.com/hitjiao/GloSAR-CDC/releases/download/GloSARCDCData/GloSAR-CDC.zip)
+**Jinqi Zhang et al.**[![arXiv](https://img.shields.io/badge/arXiv-2612.11056-b31b1b.svg)](https://arxiv.org/abs/2612.11056) [![Dataset](https://img.shields.io/badge/Dataset-Available-brightgreen.svg)](https://github.com/hitjiao/GloSAR-CDC/releases/download/GloSARCDCData/GloSAR-CDC.zip)
 
 </div>
 
