@@ -3,7 +3,7 @@
 <h1><a href="https://github.com/hitjiao/GloSAR-CDC">GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Captioning</a></h1>
 
 **Jinqi Zhang et al.**
-
+https://arxiv.org/abs/2612.11056
 </div>
 
 ## Share us a :star: if you're interested in this repo
