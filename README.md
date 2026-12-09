@@ -180,6 +180,15 @@ You can also download our pretrained model and put it in `./models_GLOSAR/`, the
 
 If you find this paper useful in your research, please consider citing:
 
+@misc{zhang2026glosarcdcglobalscalebenchmarkbitemporal,
+      title={GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning}, 
+      author={Jinqi Zhang and Di Zhuang and Shengren Wang and Lamei Zhang and Bin Zou},
+      year={2026},
+      eprint={2612.11056},
+      archivePrefix={arXiv},
+      primaryClass={eess.IV},
+      url={https://arxiv.org/abs/2612.11056}, 
+}
 
 ## Acknowledgement
 
