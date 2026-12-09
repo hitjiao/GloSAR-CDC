@@ -10,7 +10,11 @@ https://arxiv.org/abs/2612.11056
 
 Official PyTorch implementation of **GloSAR-CDC**, a global-scale benchmark for bi-temporal **SAR** change detection and change captioning.
 
-> Unlike existing change captioning datasets built on optical imagery, GloSAR-CDC is built on **Synthetic Aperture Radar (SAR)** observations, which are unaffected by cloud cover and illumination conditions.
+> SAR change detection (CD) datasets lack semantic descriptions, while current change captioning (CC)
+benchmarks predominantly rely on optical imagery. To fill this gap, we construct GloSAR-CDC, a
+global SAR CD and CC benchmark comprising 10,898 pairs of bi-temporal Sentinel-1 images, 54,490
+English change captions, and corresponding pixel-level change masks, covering approximately 78
+countries, 329 change scenarios, and six change categories.
 
 <img width="5000" height="2637" alt="tongji" src="https://github.com/user-attachments/assets/04440cb0-3b73-4765-9e21-2827909153ad" />
 
