@@ -736,7 +736,7 @@ if __name__ == '__main__':
                 trainer.args.train_stage = 's1'
                 trainer.args.checkpoint = None
                 trainer.build_model()
-                patience = 10
+                patience = 20
                 for epoch in range(trainer.start_epoch, trainer.args.num_epochs):
                     trainer.training(trainer.args, epoch)
                     trainer.validation(epoch)
