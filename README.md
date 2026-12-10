@@ -1,6 +1,6 @@
 # GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Captioning
 
-**Jinqi Zhang et al.**[![arXiv](https://img.shields.io/badge/arXiv-2612.11056-b31b1b.svg)](https://arxiv.org/abs/2612.11056) [![Dataset](https://img.shields.io/badge/Dataset-Available-brightgreen.svg)](https://github.com/hitjiao/GloSAR-CDC/releases/download/GloSARCDCData/GloSAR-CDC.zip)
+**Jinqi Zhang et al.**[![arXiv](https://img.shields.io/badge/arXiv-2612.11056-b31b1b.svg)](https://arxiv.org/abs/2612.11056) [![Dataset](https://img.shields.io/badge/Dataset-Available-brightgreen.svg)](https://github.com/hitjiao/GloSAR-CDC/releases/download/GloSARCDCData/GloSAR-CDC.zip) [!Huggingface]([https://huggingface.co/datasets/jq1207/GloSAR-CDC](https://huggingface.co/datasets/jq1207/GloSAR-CDC))
 
 </div>
 
@@ -17,6 +17,9 @@ If you find this repository useful for your research, please consider giving it 
 ## GloSAR-CDC Dataset
 
 **Download:** [GloSAR-CDC Dataset (.zip)](https://github.com/hitjiao/GloSAR-CDC/releases/download/GloSARCDCData/GloSAR-CDC.zip) (**Available Now!**)
+
+We also host the GloSAR-CDC dataset on Hugging Face Datasets for easy loading:
+[https://huggingface.co/datasets/jq1207/GloSAR-CDC](https://huggingface.co/datasets/jq1207/GloSAR-CDC)
 
 Existing SAR change detection (CD) datasets generally lack semantic descriptions, while most existing change captioning (CC) benchmarks are built upon optical imagery. To bridge this gap, we introduce **GloSAR-CDC**, a global-scale benchmark for bi-temporal SAR change detection and change captioning.
 
