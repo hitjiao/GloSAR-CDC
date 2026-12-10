@@ -92,6 +92,17 @@ pip install torch==2.0.1 torchvision==0.15.2 --index-url https://download.pytorc
 pip install -r requirements.txt
 ```
 
+**Step 5. Download the pretrained backbone weights.**
+
+Download [mit_b1.pth](https://github.com/hitjiao/GloSAR-CDC/releases/download/pretrained/mit_b1.pth)
+from the [pretrained release](https://github.com/hitjiao/GloSAR-CDC/releases/tag/pretrained)
+and place it under `model/pretrained/`:
+
+model/pretrained/mit_b1.pth
+
+This file is the ImageNet-pretrained MiT-B1 backbone used by `--network segformer-mit_b1`, and is required before training or evaluation.
+
+
 ### Dataset Preparation
 
 **Step 1. Download the dataset.**
