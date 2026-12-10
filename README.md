@@ -174,6 +174,12 @@ Three types of checkpoints are maintained during training:
 ├── best_comprehensive/   # Best combined IoU_Change and BLEU-4
 └── baseline_....log      # Training log
 ```
+> **Note on METEOR.** If you run into any METEOR-related error during evaluation,
+> download [paraphrase-en.gz](https://github.com/hitjiao/GloSAR-CDC/releases/download/meteor/paraphrase-en.gz)
+> from the [meteor release](https://github.com/hitjiao/GloSAR-CDC/releases/tag/meteor)
+> and place it under `eval_func/meteor/data/`:
+>
+>     eval_func/meteor/data/paraphrase-en.gz
 
 ### Evaluation
 
